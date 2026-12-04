@@ -1,0 +1,4 @@
+from enum import StrEnum
+class AuditOutcome(StrEnum): SUCCESS="SUCCESS"; FAILURE="FAILURE"; DENIED="DENIED"
+class AuditSeverity(StrEnum): INFO="INFO"; WARNING="WARNING"; CRITICAL="CRITICAL"
+class ActorType(StrEnum): USER="USER"; SERVICE="SERVICE"; SYSTEM="SYSTEM"; ANONYMOUS="ANONYMOUS"

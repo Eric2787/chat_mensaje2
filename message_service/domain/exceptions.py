@@ -1,0 +1,5 @@
+class DomainError(Exception): """Base domain error."""
+class MessageNotFound(DomainError): """Message does not exist."""
+class ForbiddenMessageOperation(DomainError): """Actor cannot perform operation."""
+class ConflictError(DomainError): """Optimistic concurrency conflict."""
+class ExternalDependencyError(DomainError): """Required external service failed."""

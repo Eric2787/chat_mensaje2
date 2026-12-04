@@ -1,0 +1,1 @@
+{"service":"encryption-service","version":"v1","mediaType":"application/json","headers":{"X-Caller-Id":"required","X-Correlation-Id":"required"},"encoding":"Base64 RFC 4648","aad":"Caller-defined immutable context; exact bytes required for decryption"}
